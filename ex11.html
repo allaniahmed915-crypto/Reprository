@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyShop</title>
+<link rel="stylesheet" href="ex11.css">
+</head>
+
+<body>
+
+<header>
+
+<h2>MyShop</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Products</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+
+<div class="container">
+
+<!-- FILTER -->
+
+<aside class="filters">
+
+<h3>Filters</h3>
+
+<label>Category</label>
+
+<select id="categoryFilter">
+<option value="all">All</option>
+<option value="laptop">Laptop</option>
+<option value="headset">Headset</option>
+<option value="accessories">Accessories</option>
+</select>
+
+<label>Price</label>
+
+<input type="range" id="priceFilter" min="0" max="200" value="200">
+
+<p>Max Price: $<span id="priceValue">200</span></p>
+
+</aside>
+
+
+
+<!-- PRODUCTS -->
+
+<section class="products" id="productList">
+
+
+<div class="card" data-category="laptop" data-price="99">
+
+<div class="product-image">
+
+<img src="https://www.mytek.tn/media/catalog/product/p/c/pc-portable-gamer-msi-thin-15-b13ucx-i5-13e-gen-8go-rtx-2050.jpg">
+
+<div class="overlay">
+
+<h3>Gaming Laptop</h3>
+
+<p>$99</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="card" data-category="headset" data-price="149">
+
+<div class="product-image">
+
+<img src="https://www.mytek.tn/media/catalog/product/m/i/micro-casque-gamer-filaire-aqirys-alya-noir-k.jpg">
+
+<div class="overlay">
+
+<h3>Gaming Headset</h3>
+
+<p>$149</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="card" data-category="accessories" data-price="79">
+
+<div class="product-image">
+
+<img src="https://www.mytek.tn/media/catalog/product/s/o/souris-filaire-gamer-aqirys-phoenix-rgb-noir.jpg">
+
+<div class="overlay">
+
+<h3>Gaming Mouse</h3>
+
+<p>$79</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<div class="card" data-category="accessories" data-price="129">
+
+<div class="product-image">
+
+<img src="https://www.mytek.tn/media/catalog/product/p/c/pc-de-bureau-gamer-mytek-i5-12e-gen-32go-rtx5060-8g-1.jpg">
+
+<div class="overlay">
+
+<h3>Gaming Case</h3>
+
+<p>$129</p>
+
+<button>Add to Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+
+</section>
+
+</div>
+
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<h2>What Our Clients Say</h2>
+
+<div class="reviews">
+
+<div class="review">
+Amazing products! Fast delivery and excellent service.
+<br>– Sarah T.
+</div>
+
+<div class="review">
+Great quality, very satisfied with my purchase.
+<br>– John D.
+</div>
+
+<div class="review">
+Easy ordering and great support.
+<br>– Maria K.
+</div>
+
+<div class="review">
+High quality items. Recommended!
+<br>– Ahmed L.
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<div class="footer-container">
+
+<div>
+
+<h4>About Us</h4>
+
+<p>MyShop is your go-to store for electronics and accessories.</p>
+
+</div>
+
+
+<div>
+
+<h4>Links</h4>
+
+<p>Home</p>
+<p>Products</p>
+<p>About</p>
+<p>Contact</p>
+
+</div>
+
+
+<div>
+
+<h4>Contact</h4>
+
+<p>Email: support@myshop.com</p>
+<p>Phone: +123 456 7890</p>
+
+</div>
+
+</div>
+
+<p class="copy">© 2026 MyShop</p>
+
+</footer>
+
+
+</body>
+</html>

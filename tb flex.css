@@ -1,0 +1,66 @@
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    padding: 15px;
+    background-color: #fff;
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+p {
+    margin: 12px 0 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* CONTAINER GENERAL */
+.container {
+    border: 2px solid #999;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: flex;
+    width: 680px;   /* مطابقة الصورة */
+    box-sizing: border-box;
+}
+
+.wrap {
+    display: flex;
+    flex-wrap: wrap;           /* يسمح للعناصر بالنزول لسطر جديد */
+    justify-content: flex-start; /* بداية العناصر من اليسار */
+    gap: 12px 30px;            /* 12px بين الصفوف / 30px بين العناصر */
+    padding: 10px;             /* padding داخلي للمجموعة الكاملة */
+}
+.item {
+    padding: 8px 12px;         /* padding داخل كل box */
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 13px;
+}
+
+/* 1. Row + justify-content */
+.row {
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+}
+
+/* 2. A B C (Row now) */
+.abc {
+    flex-direction: row;           /* row */
+    justify-content: space-around; /* مطابقة الصورة */
+    align-items: center;
+    height: 60px;
+}
+
+/* 4. Multiple rows + align-content */
+.multi {
+    flex-wrap: wrap;
+    height: 130px;
+    justify-content: space-around;
+    align-content: space-between;
+    gap: 10px;
+}
