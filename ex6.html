@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Media Query Exercise</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: grid;
+      gap: 10px;
+      padding: 10px;
+      grid-template-columns: repeat(4, 1fr); /* default 4 columns for large screens */
+    }
+
+    .card {
+      background: steelblue;
+      color: white;
+      padding: 40px;
+      text-align: center;
+      font-size: 20px;
+      transition: all 0.3s;
+    }
+
+    /* Extra small devices: <576px */
+    @media (max-width: 575.98px) {
+      .container {
+        grid-template-columns: 1fr; /* 1 column */
+        padding: 10px;
+      }
+      .card:nth-child(4) { /* hide 4th card on mobile */
+        display: none;
+      }
+      .card {
+        background: #ff6f61; /* different color for mobile */
+        padding: 30px; /* smaller padding */
+      }
+    }
+
+    /* Small devices: ≥576px and <768px */
+    @media (min-width: 576px) and (max-width: 767.98px) {
+      .container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+      }
+      .card {
+        background: #6fa8dc; /* different color */
+        padding: 35px;
+      }
+    }
+
+    /* Medium devices: ≥768px and <992px */
+    @media (min-width: 768px) and (max-width: 991.98px) {
+      .container {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns */
+      }
+      .card {
+        background: #93c47d;
+        padding: 40px;
+      }
+    }
+
+    /* Large devices: ≥992px */
+    @media (min-width: 992px) {
+      .container {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns */
+      }
+      .card {
+        background: steelblue;
+        padding: 50px; /* increase padding on large screens */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="card">1</div>
+    <div class="card">2</div>
+    <div class="card">3</div>
+    <div class="card">4</div>
+  </div>
+
+</body>
+</html>

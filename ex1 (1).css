@@ -1,0 +1,36 @@
+/* Basic page styling */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+/* Flex container in row */
+.flex-container {
+  display: flex;             /* enable flexbox */
+  flex-direction: row;       /* horizontal layout */
+  justify-content: space-around;  /* space between items */
+  align-items: center;       /* center items vertically */
+  border: 2px solid #333;    /* container border */
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+/* Flex items */
+.flex-item {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+/* Flex container in column */
+.flex-column {
+  display: flex;
+  flex-direction: column;       /* vertical layout */
+  justify-content: space-between; /* vertical spacing */
+  align-items: flex-start;       /* align items left */
+  border: 2px dashed #555;
+  padding: 10px;
+  height: 200px;
+}

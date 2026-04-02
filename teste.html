@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Generator</title>
+</head>
+<body>
+
+  <h2>Generate Password</h2>
+
+  <button onclick="generate()">Generate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function generateSecurePassword(length = 12) {
+      const charset = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()_+-=[]{}|;:,.<>?";
+      let password = "";
+
+      if (window.crypto && window.crypto.getRandomValues) {
+        const values = new Uint32Array(length);
+        window.crypto.getRandomValues(values);
+        for (let i = 0; i < length; i++) {
+          password += charset[values[i] % charset.length];
+        }
+      } else {
+        for (let i = 0; i < length; i++) {
+          password += charset[Math.floor(Math.random() * charset.length)];
+        }
+      }
+
+      return password;
+    }
+
+    function generate() {
+      const password = generateSecurePassword(16);
+      document.getElementById("result").textContent = password;
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Position Example</title>
+
+<style>
+
+body{
+  height:2000px;
+  font-family: Arial;
+}
+
+/* STATIC */
+.static-box{
+  background:#ddd;
+  padding:10px;
+  margin:20px;
+  position:static;
+}
+
+/* RELATIVE */
+.relative-box{
+  background:#cfe3ff;
+  padding:20px;
+  margin:20px;
+  position:relative;
+  height:120px;
+}
+
+/* ABSOLUTE CHILD */
+.absolute-box{
+  background:#ffbdbd;
+  padding:10px;
+  position:absolute;
+  top:10px;
+  right:10px;
+}
+
+/* FIXED */
+.fixed-box{
+  background:#c9ffc9;
+  padding:10px;
+  position:fixed;
+  bottom:20px;
+  right:20px;
+}
+
+/* STICKY */
+.sticky-box{
+  background:#ffe4a3;
+  padding:10px;
+  position:sticky;
+  top:0;
+}
+
+</style>
+</head>
+
+<body>
+
+<h2>Static position</h2>
+<div class="static-box">
+This element uses static position. It follows normal page flow.
+</div>
+
+<h2>Relative + Absolute</h2>
+<div class="relative-box">
+Parent with position relative
+<div class="absolute-box">
+Absolute child
+</div>
+</div>
+
+<h2>Sticky example</h2>
+<div class="sticky-box">
+I become sticky when you scroll
+</div>
+
+<p>Scroll down the page to see the sticky and fixed behavior.</p>
+
+<div class="fixed-box">
+Fixed element
+</div>
+
+</body>
+</html>
